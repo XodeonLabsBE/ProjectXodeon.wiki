@@ -1,6 +1,6 @@
 ## Download and extract
 
-Get [ProjectXodeon-Windows-x64.zip](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip) from the [latest release](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest).
+Get [ProjectXodeon_V0.3.1.zip](https://github.com/XodeonLabsBE/ProjectXodeon/raw/refs/heads/main/ProjectXodeon_V0.3.1.zip) from the main branch.
 
 Extract **Project Xodeon v0.3.1** into a new writable folder and open **ProjectXodeon.exe**. Type `help` for built-in commands and `path` to see the selected folders. An empty `plugin.available` is expected on first launch.
 

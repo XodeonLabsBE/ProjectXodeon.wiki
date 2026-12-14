@@ -5,4 +5,4 @@
 - [OSC scripts](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-scripts)
 - [Troubleshooting](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Troubleshooting)
 
-[Download for Windows](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip) · [Website](https://project.xodeonlabs.be/)
+[Download for Windows](https://github.com/XodeonLabsBE/ProjectXodeon/raw/refs/heads/main/ProjectXodeon_V0.3.1.zip) · [Website](https://project.xodeonlabs.be/)

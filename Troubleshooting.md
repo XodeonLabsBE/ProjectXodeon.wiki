@@ -1,6 +1,6 @@
 ## The terminal still opens in Dutch
 
-Download the [current Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip) and extract it to a new folder. Open **ProjectXodeon.exe** from that folder. Update any shortcut that still points to the older runner.
+Download the [current Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon/raw/refs/heads/main/ProjectXodeon_V0.3.1.zip) and extract it to a new folder. Open **ProjectXodeon.exe** from that folder. Update any shortcut that still points to the older runner.
 
 ## The library list is empty
 
