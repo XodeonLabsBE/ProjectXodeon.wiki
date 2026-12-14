@@ -1,6 +1,6 @@
 ## Find and load a library
 
-First [download the libraries you need](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and put them in the empty `osl` folder. Use `plugin.available` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
+First [download the libraries you need](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/default%20osl%27s) and put them in the empty `osl` folder. Use `plugin.available` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
 
 ```text
 import text

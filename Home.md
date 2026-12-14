@@ -12,7 +12,7 @@ Extract **Project Xodeon v0.3.1** into a new writable folder and open **ProjectX
 | `osc/` | Your OSC scripts |
 | `filesystem/` | Data used by your libraries |
 
-You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) separately. Save an archive in `osl/`, run `plugin.available` and use `import <name>` without the file extension. Only load packages you trust.
+You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/default%20osl%27s) separately. Save an archive in `osl/`, run `plugin.available` and use `import <name>` without the file extension. Only load packages you trust.
 
 ## Guides
 
@@ -23,4 +23,4 @@ You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXod
 | Run a sequence of commands | [OSC scripts](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-scripts) |
 | Change folders, fix imports or understand errors | [Troubleshooting](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Troubleshooting) |
 
-If you are building a library, see the [OSL and OSC maker guide](https://github.com/XodeonLabsBE/ProjectXodeon/blob/main/ProjectXodeon/ProjectXodeon/README/OSL-OSC-MAKER-GUIDE.md).
+If you are building a library, see the [OSL and OSC maker guide](https://github.com/XodeonLabsBE/ProjectXodeon/blob/main/docs/README/OSL-OSC-MAKER-GUIDE.md).

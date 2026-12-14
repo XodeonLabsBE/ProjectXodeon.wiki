@@ -1,6 +1,6 @@
 ## Before you start
 
-The OSC folder starts empty. For the script below, [download the optional echo and text libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) into `osl/`.
+The OSC folder starts empty. For the script below, [download the optional echo and text libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/default%20osl%27s) into `osl/`.
 
 ## Write a script
 
@@ -23,4 +23,4 @@ Enter `oscrun greeting` in the terminal. Use `path` to find the script folder if
 - A library that the script loads temporarily is released when the script finishes.
 - Use paths relative to the OSC folder. For example, `oscrun demos/greeting` opens `osc/demos/greeting.osc` with the default folder layout.
 
-The [maker guide](https://github.com/XodeonLabsBE/ProjectXodeon/blob/main/ProjectXodeon/ProjectXodeon/README/OSL-OSC-MAKER-GUIDE.md#7-write-an-osc-script) covers parallel tasks, error handling and result checks.
+The [maker guide](https://github.com/XodeonLabsBE/ProjectXodeon/blob/main/docs/README/OSL-OSC-MAKER-GUIDE.md#7-write-an-osc-script) covers parallel tasks, error handling and result checks.
