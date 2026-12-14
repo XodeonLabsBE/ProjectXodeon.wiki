@@ -4,6 +4,8 @@ Download the [current Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon
 
 ## The library list is empty
 
+This is normal on first launch. [Download optional OSL files](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and place them in the selected folder.
+
 1. Enter `osl.list` to see available archives. `plugin.list` only shows permanent installations.
 2. Enter `path` and find `path_OSL`. The selected folder should contain files such as `echo.osl` and `math.osl`.
 3. If you copied the executable alone, extract the entire ZIP. If a saved setting points elsewhere, set the path explicitly.

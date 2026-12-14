@@ -1,28 +1,16 @@
 ## Download and extract
 
-Get [ProjectXodeon-Windows-x64.zip](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip) from the [latest release](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest). On Windows 10 or 11 x64, right-click the ZIP, select **Extract All** and open the extracted **ProjectXodeon** folder. You do not need a separate Python installation.
+Get [ProjectXodeon-Windows-x64.zip](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip) from the [latest release](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest).
 
-| Item | Purpose |
+Extract **Project Xodeon v0.3.1** into a new writable folder and open **ProjectXodeon.exe**. Type `help` for built-in commands and `path` to see the selected folders. An empty `osl.list` is expected on first launch.
+
+| Folder | What to add |
 | --- | --- |
-| `ProjectXodeon.exe` | Starts the English terminal |
-| `osl/` | Contains ten importable library archives |
-| `osc/welcome.osc` | Demonstrates a script with three libraries |
-| `filesystem/` | Data directory passed to library commands |
-| `fast_start.md` and `README/` | Offline guides |
+| `osl/` | Trusted OSL library archives |
+| `osc/` | Your OSC scripts |
+| `filesystem/` | Data used by your libraries |
 
-## First launch
-
-Start **ProjectXodeon.exe**. Enter each line at the prompt.
-
-```text
-path
-osl.list
-import math
-help.math.add
-math.add left[20] right[22]
-```
-
-`path` shows the folders in use. `osl.list` shows available archives. The final command adds two numbers and returns 42. Type `help` for the terminal commands and `exit` to close it.
+You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) separately. Save an archive in `osl/`, run `osl.list` and use `import <name>` without the file extension. Only load packages you trust.
 
 ## Upgrade from the earlier runner
 

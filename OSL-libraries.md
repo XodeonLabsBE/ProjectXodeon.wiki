@@ -1,6 +1,6 @@
 ## Find and load a library
 
-Use `osl.list` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
+First [download the libraries you need](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and put them in the empty `osl` folder. Use `osl.list` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
 
 ```text
 import text
@@ -11,7 +11,7 @@ text.upper text["Project Xodeon"]
 
 The last command returns `PROJECT XODEON`. Arguments use `name[value]` pairs separated by spaces.
 
-## Ten bundled libraries
+## Optional libraries
 
 Import the library in the first column before running its example.
 

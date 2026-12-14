@@ -1,22 +1,18 @@
-Welcome to the ProjectXodeon wiki!
+# Project Xodeon v0.3.1
 
-Project Xodeon is a portable terminal for Windows x64. You can run commands from local OSL libraries and combine them in OSC scripts. The Windows ZIP includes the English terminal, ten libraries, a sample script and the documentation.
+The Windows ZIP contains the English terminal, documentation and three empty folders. No libraries, scripts, tests or saved settings are included.
 
 **[Download the Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest/download/ProjectXodeon-Windows-x64.zip)** · [Release notes](https://github.com/XodeonLabsBE/ProjectXodeon/releases/latest) · [Website](https://project.xodeonlabs.be/)
 
-## Your first minute
+Extract **Project Xodeon v0.3.1** into a new writable folder and open **ProjectXodeon.exe**. Type `help` for built-in commands and `path` to see the selected folders. An empty `osl.list` is expected on first launch.
 
-1. Extract the entire ZIP into a writable folder.
-2. Open **ProjectXodeon.exe**. The welcome screen lists the available libraries.
-3. Enter these commands one line at a time.
+| Folder | What to add |
+| --- | --- |
+| `osl/` | Trusted OSL library archives |
+| `osc/` | Your OSC scripts |
+| `filesystem/` | Data used by your libraries |
 
-```text
-osl.list
-import echo
-echo.echo text["Hello from Project Xodeon"]
-```
-
-The last command prints **Hello from Project Xodeon**. Type `oscrun welcome` to see three libraries working together.
+You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) separately. Save an archive in `osl/`, run `osl.list` and use `import <name>` without the file extension. Only load packages you trust.
 
 ## Guides
 

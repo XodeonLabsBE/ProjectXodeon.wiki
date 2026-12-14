@@ -1,6 +1,6 @@
-## Run the included example
+## Before you start
 
-At the Project Xodeon prompt, type `oscrun welcome`. The script in `osc/welcome.osc` prints a greeting, adds two numbers and converts a line of text to uppercase.
+The OSC folder starts empty. For the script below, [download the optional echo and text libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) into `osl/`.
 
 ## Write a script
 
