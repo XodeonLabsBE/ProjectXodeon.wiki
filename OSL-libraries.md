@@ -1,6 +1,6 @@
 ## Find and load a library
 
-First [download the libraries you need](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and put them in the empty `osl` folder. Use `osl.list` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
+First [download the libraries you need](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and put them in the empty `osl` folder. Use `plugin.available` to see archives available in the selected OSL folder. Use `import` to load one for the current session. Then ask for help with a library or one of its commands.
 
 ```text
 import text
@@ -40,6 +40,6 @@ plugin.inspect name[echo]
 
 `pimport` runs a command to check the package before registering it. Only import libraries you trust. To turn the installed version off or back on, use `plugin.disable name[echo]` and `plugin.enable name[echo] version[1.0.0]`.
 
-An empty `plugin.list` is normal before your first permanent installation. The files listed by `osl.list` are still available.
+An empty `plugin.list` is normal before your first permanent installation. The files listed by `plugin.available` are still available.
 
 [Run multiple commands in an OSC script](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-scripts) · [Troubleshooting](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Troubleshooting)

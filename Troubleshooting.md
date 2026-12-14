@@ -6,7 +6,7 @@ Download the [current Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon
 
 This is normal on first launch. [Download optional OSL files](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/ProjectXodeon/ProjectXodeon/osl) and place them in the selected folder.
 
-1. Enter `osl.list` to see available archives. `plugin.list` only shows permanent installations.
+1. Enter `plugin.available` to see available archives. `plugin.list` only shows permanent installations.
 2. Enter `path` and find `path_OSL`. The selected folder should contain files such as `echo.osl` and `math.osl`.
 3. If you copied the executable alone, extract the entire ZIP. If a saved setting points elsewhere, set the path explicitly.
 
@@ -23,7 +23,7 @@ Use the actual locations on your computer. The app saves your choices in `paths.
 | Message | What to do |
 | --- | --- |
 | `path_not_configured` | Set the folder identified in the message. |
-| `unknown_library` | Check the name in `osl.list` and run `import` before using its commands. |
+| `unknown_library` | Check the name in `plugin.available` and run `import` before using its commands. |
 | `duplicate_library` | Use the already loaded library. To change from a temporary import to a permanent install, start a new session and use `pimport`. |
 | `unknown_command` | Use `help.echo` or the matching library name to see available commands. |
 | `missing_argument` | Use command help, for example `help.math.add`, to find the required inputs. |
