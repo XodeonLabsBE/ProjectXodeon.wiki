@@ -1,26 +1,30 @@
 # Project Xodeon v0.3.1
 
-The Windows ZIP contains the English terminal, documentation and three empty folders. No libraries, scripts, tests or saved settings are included.
+Project Xodeon is a portable English-language terminal for Windows 10 and 11 x64. Use it to run commands from local OSL libraries and combine them in OSC scripts. The starter includes its own Python runtime.
 
-**[Download the Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon/raw/refs/heads/main/ProjectXodeon_V0.3.1.zip)** · [Project files](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/Project%20Xodeon%20v0.3.1) · [Website](https://project.xodeonlabs.be/)
+## Choose a download
 
-Extract **Project Xodeon v0.3.1** into a new writable folder and open **ProjectXodeon.exe**. Type `help` for built-in commands and `path` to see the selected folders. An empty `plugin.available` is expected on first launch.
+| What you want | Where to get it | What you start with |
+| --- | --- | --- |
+| A clean workspace | [Windows ZIP](https://github.com/XodeonLabsBE/ProjectXodeon/raw/refs/heads/main/ProjectXodeon_V0.3.1.zip) | The EXE, offline guides and empty `osl/`, `osc/` and `filesystem/` folders |
+| Starter libraries and scripts | [Project Xodeon v0.3.1 on main](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/Project%20Xodeon%20v0.3.1) | The same EXE and guides, ten removable OSLs, five editable OSC scripts and an empty `filesystem/` |
+| One library | [Browse individual OSL files](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/default%20osl%27s) | Copy the selected `.osl` file into your active `osl/` folder |
 
-| Folder | What to add |
-| --- | --- |
-| `osl/` | Trusted OSL library archives |
-| `osc/` | Your OSC scripts |
-| `filesystem/` | Data used by your libraries |
+For the clean package, choose `ProjectXodeon_V0.3.1.zip`. GitHub’s **Code → Download ZIP** downloads the entire repository. For the ten-library setup, extract the repository and open its **Project Xodeon v0.3.1** subfolder. You can also use that subfolder in a clone of `main`. Keep the executable and its folders together.
 
-You can [download optional libraries](https://github.com/XodeonLabsBE/ProjectXodeon/tree/main/default%20osl%27s) separately. Save an archive in `osl/`, run `plugin.available` and use `import <name>` without the file extension. Only load packages you trust.
+## Runner documentation
 
-## Guides
+- [Installation and folders](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Getting-started)
+- [Runner architecture](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Runner)
+- [Commands and plugin management](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Terminal-reference)
+- [OSL format and runtime protocol](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Making-an-OSL)
+- [OSC script grammar](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-grammar)
+- [Troubleshooting](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Troubleshooting)
+- [Changes and limitations](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Version-notes)
 
-| I want to… | Read |
-| --- | --- |
-| Install or upgrade Project Xodeon | [Getting started](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Getting-started) |
-| Find a command or use one of the ten libraries | [OSL libraries](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSL-libraries) |
-| Run a sequence of commands | [OSC scripts](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-scripts) |
-| Change folders, fix imports or understand errors | [Troubleshooting](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/Troubleshooting) |
+## Separate test component references
 
-If you are building a library, see the [OSL and OSC maker guide](https://github.com/XodeonLabsBE/ProjectXodeon/blob/main/docs/README/OSL-OSC-MAKER-GUIDE.md).
+- [OSL library catalog](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSL-libraries)
+- [OSC script catalog](https://github.com/XodeonLabsBE/ProjectXodeon/wiki/OSC-scripts)
+
+[Website](https://project.xodeonlabs.be/) · [Repository](https://github.com/XodeonLabsBE/ProjectXodeon)
